@@ -3,3 +3,12 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .env
+
+mutual-fund-analysis/
+└── data/
+    └── raw/
+        ├── aum_by_fund_house.csv
+        ├── scheme_performance.csv
+        ├── other_dataset_3.csv
+        ├── other_dataset_4.csv
+        └── ...
