@@ -77,4 +77,4 @@ Stores investor transaction records.
 | transaction_id | INTEGER | Unique transaction identifier |
 | investor_id | TEXT | Investor identifier |
 | amfi_code | INTEGER | Mutual fund scheme code (Foreign Key) |
-| date_key | INTEGER | Transaction date identifier (
+| date_key | INTEGER | Transaction date identifier 
